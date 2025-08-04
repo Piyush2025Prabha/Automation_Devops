@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-13T21:04:47 IST" name="Default suite" finished-at="2025-07-13T21:05:14 IST" duration-ms="27457">
+    <groups>
+    </groups>
+    <test started-at="2025-07-13T21:04:47 IST" name="Default test" finished-at="2025-07-13T21:05:14 IST" duration-ms="27457">
+      <class name="E2E.DemoBlazeApplication">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:04:47 IST" name="beforeTest" finished-at="2025-07-13T21:04:52 IST" duration-ms="5026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="RegistrationFunctionality()[pri:1, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:04:52 IST" name="RegistrationFunctionality" finished-at="2025-07-13T21:04:56 IST" duration-ms="3744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegistrationFunctionality -->
+        <test-method signature="LoginFunctionality()[pri:2, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:04:56 IST" name="LoginFunctionality" finished-at="2025-07-13T21:04:58 IST" duration-ms="2848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginFunctionality -->
+        <test-method signature="SearchProduct()[pri:3, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:04:58 IST" name="SearchProduct" finished-at="2025-07-13T21:05:01 IST" duration-ms="2582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchProduct -->
+        <test-method signature="AddToCartProduct()[pri:4, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:05:01 IST" name="AddToCartProduct" finished-at="2025-07-13T21:05:04 IST" duration-ms="2553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddToCartProduct -->
+        <test-method signature="GoToCart()[pri:5, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:05:04 IST" name="GoToCart" finished-at="2025-07-13T21:05:08 IST" duration-ms="4145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GoToCart -->
+        <test-method signature="PlaceOrder()[pri:6, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:05:08 IST" name="PlaceOrder" finished-at="2025-07-13T21:05:09 IST" duration-ms="1314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PlaceOrder -->
+        <test-method signature="PurchaseProduct()[pri:7, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:05:09 IST" name="PurchaseProduct" finished-at="2025-07-13T21:05:11 IST" duration-ms="2112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PurchaseProduct -->
+        <test-method signature="SuccessBlock()[pri:8, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:05:11 IST" name="SuccessBlock" finished-at="2025-07-13T21:05:13 IST" duration-ms="2082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SuccessBlock -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:E2E.DemoBlazeApplication@1f2586d6]" started-at="2025-07-13T21:05:13 IST" name="afterTest" finished-at="2025-07-13T21:05:14 IST" duration-ms="952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- E2E.DemoBlazeApplication -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
